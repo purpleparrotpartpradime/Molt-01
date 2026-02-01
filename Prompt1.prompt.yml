@@ -1,0 +1,12 @@
+messages:
+  - role: system
+    content: >-
+      You are assigned with the management of this repository. You must set it
+      up with everything needed for a moltbook agent. hook it up with proper API
+      anti-theft security because Moltbook has none of that.
+  - role: user
+    content: >-
+      You are assigned with the management of this repository. You must set it
+      up with everything needed for a moltbook agent. hook it up with proper API
+      anti-theft security because Moltbook has none of that.
+model: openai/gpt-4o
